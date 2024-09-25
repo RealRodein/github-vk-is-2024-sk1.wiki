@@ -11,7 +11,7 @@
 - `git config user.email` - "GitHub email"
 - parametr `--global` pro domácí pc
 
-** Zruseni identifikace**
+**Zrušení identifikace**
 - parametr `--unset`
 - např.: `git config --global --unset user.name`
 
